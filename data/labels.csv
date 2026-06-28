@@ -1,0 +1,5 @@
+image,report,label
+
+img1.jpg,rep1.txt,malignant
+img2.jpg,rep2.txt,benign
+img3.jpg,rep3.txt,malignant

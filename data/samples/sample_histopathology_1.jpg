@@ -1,0 +1,14 @@
+This is a placeholder file for a sample histopathology image.
+In a real implementation, this would be an actual histopathology slide image.
+
+To use this system with real images:
+1. Add actual histopathology images (.jpg, .png, .tiff) to this directory
+2. The images should be histopathology slides showing tissue samples
+3. Common formats: H&E stained tissue sections
+4. Recommended resolution: 512x512 pixels or higher
+
+Sample image types to include:
+- Benign tissue samples
+- Malignant tissue samples
+- Different cancer types if available
+- Various staining methods

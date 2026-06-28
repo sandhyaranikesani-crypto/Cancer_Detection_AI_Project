@@ -1,0 +1,17 @@
+# This is a placeholder for a trained cancer detection model
+# In a real implementation, this would be a PyTorch model file (.pth)
+# containing trained weights for histopathology image classification
+
+# To create a real model file:
+# 1. Train a model on histopathology dataset
+# 2. Save using: torch.save(model.state_dict(), 'models/cancer_model.pth')
+# 3. The model should have ResNet50-based architecture with binary classification
+
+# Current setup will use pretrained ResNet50 as base
+# This provides random predictions but demonstrates the workflow
+
+# Model architecture expected:
+# - Input: 3x224x224 RGB images
+# - Backbone: ResNet50 (pretrained)
+# - Classification: 2 classes (Benign, Malignant)
+# - Output: Probability scores for each class
